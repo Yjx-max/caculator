@@ -1,0 +1,900 @@
+[
+    {
+        "id": "length",
+        "name": "长度",
+        "isDefault": true,
+        "units": [
+            {
+                "name": "nm",
+                "displayName": "纳米",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "mil",
+                "displayName": "密尔",
+                "transform": 0.0000254,
+                "isBase": false
+            },
+            {
+                "name": "μm",
+                "displayName": "微米",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "hao",
+                "displayName": "毫",
+                "transform": 0.0000333,
+                "isBase": false
+            },
+            {
+                "name": "li",
+                "displayName": "厘",
+                "transform": 0.000333,
+                "isBase": false
+            },
+            {
+                "name": "mm",
+                "displayName": "毫米",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "fen",
+                "displayName": "分",
+                "transform": 0.00333,
+                "isBase": false
+            },
+            {
+                "name": "cm",
+                "displayName": "厘米",
+                "transform": 0.01,
+                "isBase": false
+            },
+            {
+                "name": "in",
+                "displayName": "英寸",
+                "transform": 0.0254,
+                "isBase": false
+            },
+            {
+                "name": "cun",
+                "displayName": "寸",
+                "transform": 0.0333,
+                "isBase": false
+            },
+            {
+                "name": "dm",
+                "displayName": "分米",
+                "transform": 0.1,
+                "isBase": false
+            },
+            {
+                "name": "ft",
+                "displayName": "英尺",
+                "transform": 0.3048,
+                "isBase": false
+            },
+            {
+                "name": "chi",
+                "displayName": "尺",
+                "transform": 0.333,
+                "isBase": false
+            },
+            {
+                "name": "m",
+                "displayName": "米",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "zhang",
+                "displayName": "丈",
+                "transform": 3.33,
+                "isBase": false
+            },
+            {
+                "name": "li",
+                "displayName": "里",
+                "transform": 500,
+                "isBase": false
+            },
+            {
+                "name": "km",
+                "displayName": "千米",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "nmi",
+                "displayName": "海里",
+                "transform": 1852,
+                "isBase": false
+            },
+            {
+                "name": "mi",
+                "displayName": "英里",
+                "transform": 1609.26939,
+                "isBase": false
+            },
+            {
+                "name": "au",
+                "displayName": "天文单位",
+                "transform": 149600000000,
+                "isBase": false
+            },
+            {
+                "name": "ly",
+                "displayName": "光年",
+                "transform": 9467000000000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "weight",
+        "name": "质量",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "μg",
+                "displayName": "微克",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "mg",
+                "displayName": "毫克",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "ct",
+                "displayName": "克拉",
+                "transform": 0.000002,
+                "isBase": false
+            },
+            {
+                "name": "g",
+                "displayName": "克",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "qian",
+                "displayName": "钱",
+                "transform": 0.005,
+                "isBase": false
+            },
+            {
+                "name": "liang",
+                "displayName": "两",
+                "transform": 0.05,
+                "isBase": false
+            },
+            {
+                "name": "jin",
+                "displayName": "斤",
+                "transform": 0.5,
+                "isBase": false
+            },
+            {
+                "name": "kg",
+                "displayName": "千克",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "dan",
+                "displayName": "担",
+                "transform": 50,
+                "isBase": false
+            },
+            {
+                "name": "t",
+                "displayName": "吨",
+                "transform": 1000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "time",
+        "name": "时间",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "ns",
+                "displayName": "纳秒",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "μs",
+                "displayName": "微秒",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "ms",
+                "displayName": "毫秒",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "s",
+                "displayName": "秒",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "min",
+                "displayName": "分",
+                "transform": 60,
+                "isBase": false
+            },
+            {
+                "name": "h",
+                "displayName": "时",
+                "transform": 3600,
+                "isBase": false
+            },
+            {
+                "name": "day",
+                "displayName": "天",
+                "transform": 86400,
+                "isBase": false
+            },
+            {
+                "name": "week",
+                "displayName": "周",
+                "transform": 604800,
+                "isBase": false
+            },
+            {
+                "name": "yrs",
+                "displayName": "年",
+                "transform": 31536000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "area",
+        "name": "面积",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "μm²",
+                "displayName": "平方微米",
+                "transform": 0.000000000001,
+                "isBase": false
+            },
+            {
+                "name": "mm²",
+                "displayName": "平方毫米",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "cm²",
+                "displayName": "平方厘米",
+                "transform": 0.0001,
+                "isBase": false
+            },
+            {
+                "name": "dm²",
+                "displayName": "平方分米",
+                "transform": 0.01,
+                "isBase": false
+            },
+            {
+                "name": "m²",
+                "displayName": "平方米",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "fen",
+                "displayName": "分",
+                "transform": 66.67,
+                "isBase": false
+            },
+            {
+                "name": "are",
+                "displayName": "公亩",
+                "transform": 100,
+                "isBase": false
+            },
+            {
+                "name": "mu",
+                "displayName": "亩",
+                "transform": 666.67,
+                "isBase": false
+            },
+            {
+                "name": "ha",
+                "displayName": "公顷",
+                "transform": 10000,
+                "isBase": false
+            },
+            {
+                "name": "qing",
+                "displayName": "顷",
+                "transform": 66666.67,
+                "isBase": false
+            },
+            {
+                "name": "km²",
+                "displayName": "平方千米",
+                "transform": 1000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "volume",
+        "name": "体积",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "mm³",
+                "displayName": "立方毫米",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "cm³",
+                "displayName": "立方厘米",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mL",
+                "displayName": "毫升",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "cL",
+                "displayName": "厘升",
+                "transform": 0.00001,
+                "isBase": false
+            },
+            {
+                "name": "dL",
+                "displayName": "公升",
+                "transform": 0.0001,
+                "isBase": false
+            },
+            {
+                "name": "dm³",
+                "displayName": "立方分米",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "L",
+                "displayName": "升",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "hL",
+                "displayName": "百升",
+                "transform": 0.1,
+                "isBase": false
+            },
+            {
+                "name": "m³",
+                "displayName": "立方米",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "km³",
+                "displayName": "立方千米",
+                "transform": 1000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "data",
+        "name": "数据",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "bit",
+                "displayName": "比特",
+                "transform": 0.125,
+                "isBase": false
+            },
+            {
+                "name": "b",
+                "displayName": "字节",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "kb",
+                "displayName": "千字节",
+                "transform": 1024,
+                "isBase": false
+            },
+            {
+                "name": "Mb",
+                "displayName": "兆字节",
+                "transform": 1048576,
+                "isBase": false
+            },
+            {
+                "name": "Gb",
+                "displayName": "千兆字节",
+                "transform": 1073741824,
+                "isBase": false
+            },
+            {
+                "name": "Tb",
+                "displayName": "太字节",
+                "transform": 1099511627776,
+                "isBase": false
+            },
+            {
+                "name": "Pb",
+                "displayName": "拍字节",
+                "transform": 1125900000000000,
+                "isBase": false
+            },
+            {
+                "name": "Eb",
+                "displayName": "艾字节",
+                "transform": 1152900000000000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "temperature",
+        "name": "温度",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "°C",
+                "displayName": "摄氏度",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "°Re",
+                "displayName": "列氏度",
+                "transform": 1.25,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "velocity",
+        "name": "速度",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "m/s",
+                "displayName": "米每秒",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "km/s",
+                "displayName": "千米每秒",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "c",
+                "displayName": "光速",
+                "transform": 299796000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "energy",
+        "name": "能量",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "erg",
+                "displayName": "尔格",
+                "transform": 0.0000001,
+                "isBase": false
+            },
+            {
+                "name": "J",
+                "displayName": "焦耳",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "cal",
+                "displayName": "卡路里",
+                "transform": 4.184,
+                "isBase": false
+            },
+            {
+                "name": "kJ",
+                "displayName": "千焦",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "kcal",
+                "displayName": "千卡",
+                "transform": 4184,
+                "isBase": false
+            },
+            {
+                "name": "ps·h",
+                "displayName": "米制马力时",
+                "transform": 2647795.5,
+                "isBase": false
+            },
+            {
+                "name": "hp·h",
+                "displayName": "英制马力时",
+                "transform": 2684519.54,
+                "isBase": false
+            },
+            {
+                "name": "kW·h",
+                "displayName": "千瓦时",
+                "transform": 3600000,
+                "isBase": false
+            },
+            {
+                "name": "kg·m",
+                "displayName": "千克米",
+                "transform": 9.80392,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "pressure",
+        "name": "压强",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "Pa",
+                "displayName": "帕斯卡",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "hPa",
+                "displayName": "百帕",
+                "transform": 100,
+                "isBase": false
+            },
+            {
+                "name": "mbar",
+                "displayName": "巴",
+                "transform": 100,
+                "isBase": false
+            },
+            {
+                "name": "kPa",
+                "displayName": "千帕",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "bar",
+                "displayName": "巴",
+                "transform": 100000,
+                "isBase": false
+            },
+            {
+                "name": "mPa",
+                "displayName": "兆帕",
+                "transform": 1000000,
+                "isBase": false
+            },
+            {
+                "name": "atm",
+                "displayName": "大气压",
+                "transform": 101325,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "electric_current",
+        "name": "电流",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "nA",
+                "displayName": "纳安",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "μA",
+                "displayName": "微安",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mA",
+                "displayName": "毫安",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "A",
+                "displayName": "安培",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "abA",
+                "displayName": "绝对安培",
+                "transform": 10,
+                "isBase": false
+            },
+            {
+                "name": "kA",
+                "displayName": "千安",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "MA",
+                "displayName": "兆安",
+                "transform": 1000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "voltage",
+        "name": "电压",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "abV",
+                "displayName": "绝对伏特",
+                "transform": 0.00000001,
+                "isBase": false
+            },
+            {
+                "name": "nV",
+                "displayName": "纳伏",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "μV",
+                "displayName": "微伏",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mV",
+                "displayName": "毫伏",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "V",
+                "displayName": "伏特",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "stV",
+                "displayName": "静伏特",
+                "transform": 299.792458,
+                "isBase": false
+            },
+            {
+                "name": "kV",
+                "displayName": "千伏",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "MV",
+                "displayName": "兆伏",
+                "transform": 1000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "resistance",
+        "name": "电阻",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "abΩ",
+                "displayName": "绝对欧姆",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "nΩ",
+                "displayName": "纳欧",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "μΩ",
+                "displayName": "微欧",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mΩ",
+                "displayName": "毫欧",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "Ω",
+                "displayName": "欧姆",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "kΩ",
+                "displayName": "千欧",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "MΩ",
+                "displayName": "兆欧",
+                "transform": 1000000,
+                "isBase": false
+            },
+            {
+                "name": "stΩ",
+                "displayName": "静欧姆",
+                "transform": 898755178740,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "power",
+        "name": "功率",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "nW",
+                "displayName": "纳瓦",
+                "transform": 0.000000001,
+                "isBase": false
+            },
+            {
+                "name": "μW",
+                "displayName": "微瓦",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mW",
+                "displayName": "毫瓦",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "W",
+                "displayName": "瓦特",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "ps",
+                "displayName": "米制马力",
+                "transform": 735.5,
+                "isBase": false
+            },
+            {
+                "name": "hp",
+                "displayName": "英制马力",
+                "transform": 745.7,
+                "isBase": false
+            },
+            {
+                "name": "kW",
+                "displayName": "千瓦",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "kcal/s",
+                "displayName": "千卡每秒",
+                "transform": 4184.1,
+                "isBase": false
+            },
+            {
+                "name": "MW",
+                "displayName": "兆瓦",
+                "transform": 1000000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "force",
+        "name": "力",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "dyn",
+                "displayName": "达因",
+                "transform": 0.00001,
+                "isBase": false
+            },
+            {
+                "name": "N",
+                "displayName": "牛顿",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "kN",
+                "displayName": "千牛",
+                "transform": 1000,
+                "isBase": false
+            }
+        ]
+    },
+    {
+        "id": "illuminance",
+        "name": "光照度",
+        "isDefault": false,
+        "units": [
+            {
+                "name": "μlx",
+                "displayName": "微勒",
+                "transform": 0.000001,
+                "isBase": false
+            },
+            {
+                "name": "mlx",
+                "displayName": "毫勒",
+                "transform": 0.001,
+                "isBase": false
+            },
+            {
+                "name": "lx",
+                "displayName": "勒克斯",
+                "transform": 1,
+                "isBase": true
+            },
+            {
+                "name": "fc",
+                "displayName": "英尺烛光",
+                "transform": 10.76,
+                "isBase": false
+            },
+            {
+                "name": "klx",
+                "displayName": "千勒",
+                "transform": 1000,
+                "isBase": false
+            },
+            {
+                "name": "ph",
+                "displayName": "辐透",
+                "transform": 10000,
+                "isBase": false
+            }
+        ]
+    }
+]
